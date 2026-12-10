@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SIGHT · L'assistant IA qui voit ton écran</title>
+  <meta name="description" content="SIGHT est un assistant IA pour Windows : il voit ton écran, te répond à la voix et vole jusqu'au bouton où cliquer.">
+  <meta property="og:title" content="SIGHT · L'assistant IA qui voit ton écran">
+  <meta property="og:description" content="Il voit ton écran, te répond et te montre où cliquer. Pour Windows 10 et 11.">
+  <meta property="og:image" content="img/logo-512.png">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" type="image/svg+xml" href="img/logo.svg">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!--
+  À COMPLÉTER avant de mettre en ligne (cherche « À COMPLÉTER ») :
+  - le prix (section #prix)
+  - le lien d'achat Lemon Squeezy : remplace tous les href="#acheter-lien"
+  - ton e-mail de contact (pied de page)
+-->
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="./"><img src="img/logo.svg" alt="">SIGHT</a>
+    <div class="links">
+      <a href="#histoire">Comment ça marche</a>
+      <a href="#fonctions">Fonctions</a>
+      <a href="#prix">Prix</a>
+      <a href="#faq">Questions</a>
+      <a class="btn" href="#obtenir">Obtenir SIGHT</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="pill">SIGHT 1.6 · pour Windows 10 et 11</span>
+    <img class="mascot" src="img/mascot.svg" alt="La mascotte de SIGHT">
+    <h1>L'assistant IA<br><span class="grad">qui voit ton écran.</span></h1>
+    <p class="lead">Pose ta question à voix haute. SIGHT regarde ce que tu fais, te répond,
+      et vole jusqu'au bouton où cliquer.</p>
+    <div class="ctas">
+      <a class="btn" href="#acheter-lien">Acheter SIGHT</a>
+      <a class="btn ghost" href="#histoire">Voir comment ça marche</a>
+    </div>
+    <small>Paiement unique · Mises à jour incluses · Remboursé sous 14 jours</small>
+    <div class="scroll-hint" aria-hidden="true"></div>
+  </div>
+</header>
+
+<!-- ── The scrolling story: the screen stays, the notch changes ── -->
+<section class="story" id="histoire">
+  <div class="stage" data-step="0">
+    <div class="fit"><div class="screen" aria-hidden="true">
+      <div class="win">
+        <div class="bar"><i></i><i></i><i></i><span>Rapport annuel.docx</span></div>
+        <div class="tools"><b>Fichier</b><b class="target">Exporter</b><b>Insertion</b><b>Mise en page</b><b>Révision</b></div>
+        <div class="doc"><h4>Rapport annuel 2026</h4><p></p><p></p><p></p><p></p><p></p><p></p><p></p><p></p></div>
+        <div class="scan"></div>
+      </div>
+
+      <div class="notch">
+        <div class="seat"></div>
+        <div class="row">
+          <span class="idle">Demande à SIGHT…</span>
+          <span class="typed">Comment j'exporte ce document en PDF ?</span>
+          <span class="waves"><i></i><i></i><i></i><i></i></span>
+        </div>
+        <div class="answer">
+          <h5>Exporter en PDF, en 3 clics</h5>
+          <ol>
+            <li>Clique sur <b>Exporter</b>, en haut.</li>
+            <li>Choisis <b>Créer un PDF</b>.</li>
+            <li>Donne un nom, puis <b>Publier</b>. C'est fait !</li>
+          </ol>
+        </div>
+        <div class="drawer">
+          <div class="tabs"><span>🕘</span><span>✅</span><span>🌐</span><span>📝</span><span>⏱️</span><span>🌤️</span><span>📊</span><span>🎵</span></div>
+          <div class="widgets">
+            <div class="w meteo">Paris · Ensoleillé<b>18°</b>Max 21° · Min 11°</div>
+            <div class="w timer">Minuteur<b>24:59</b>Concentration</div>
+          </div>
+        </div>
+      </div>
+
+      <img class="fly" src="img/mascot.svg" alt="">
+      <div class="bubble">C'est ici ! 👇</div>
+    </div></div>
+
+    <div class="captions">
+      <p class="on"><b>Toujours là</b>, sans gêner : SIGHT attend dans le notch, en haut de ton écran.</p>
+      <p><b>Pose ta question</b>, à voix haute avec <kbd>Ctrl</kbd> + <kbd>Win</kbd>, ou au clavier.</p>
+      <p><b>Il regarde ton écran</b> pour comprendre où tu en es.</p>
+      <p><b>Et vole jusqu'au bon bouton.</b> Plus besoin de chercher.</p>
+      <p><b>Il t'explique</b>, pas à pas, puis retourne à sa place.</p>
+      <p><b>Et tout le reste</b> : notes, météo, musique… à un survol.</p>
+    </div>
+    <div class="dots"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+</section>
+
+<!-- ── Features ── -->
+<section class="block" id="fonctions">
+  <div class="wrap">
+    <div class="eyebrow reveal">Fonctions</div>
+    <h2 class="reveal">Tout, d'un coup d'œil.</h2>
+    <p class="sub reveal">Un survol pour l'ouvrir, jamais dans le chemin. Chaque outil vit dans le notch.</p>
+
+    <div class="feature reveal">
+      <div>
+        <span class="tag">DEMANDE À SIGHT</span>
+        <h3>Une question ? Il voit déjà de quoi tu parles.</h3>
+        <p>Plus besoin de décrire ton écran ou de faire une capture : SIGHT regarde la fenêtre ouverte
+          et répond à l'oral et par écrit, en français.</p>
+      </div>
+      <div class="mock">
+        <div class="mbar"><img src="img/mascot.svg" alt="">Demande à SIGHT…</div>
+        <div class="msg">Pourquoi ma formule affiche #REF! ?</div>
+        <div class="reply">La cellule B4 que tu utilises a été supprimée. Remplace <b>B4</b> par <b>C4</b> dans la formule de la colonne D : je te montre où.</div>
+        <div class="meta">Claude · Entrée pour une autre question</div>
+      </div>
+    </div>
+
+    <div class="feature reveal">
+      <div>
+        <span class="tag">GUIDE</span>
+        <h3>Il te montre où cliquer.</h3>
+        <p>Dans n'importe quel logiciel, même celui que tu découvres : la mascotte vole jusqu'au bon
+          bouton, l'entoure, et te guide étape par étape.</p>
+      </div>
+      <div class="mock" style="align-items:center">
+        <div class="digits" style="gap:16px">
+          <img src="img/mascot.svg" alt="" style="width:70px;filter:drop-shadow(0 10px 24px rgba(176,38,255,.5))">
+          <div class="reply" style="border-radius:16px 16px 16px 4px">Clique sur <b>Paramètres</b>, juste là 👇</div>
+        </div>
+        <div class="mbar" style="justify-content:center;gap:18px;color:#ddd">
+          <span>Accueil</span><span>Projets</span>
+          <span style="padding:6px 12px;border-radius:8px;border:2px solid #b026ff;box-shadow:0 0 0 5px rgba(176,38,255,.2);color:#fff">Paramètres</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature reveal">
+      <div>
+        <span class="tag">TRADUCTION</span>
+        <h3>Traduis, côte à côte.</h3>
+        <p>Il reconnaît la langue tout seul. Colle un texte, ou demande-lui de traduire ce qui est à l'écran.</p>
+      </div>
+      <div class="mock">
+        <div class="tr">
+          <div><small>Anglais</small>Good morning! See you at the station at 3 PM.</div>
+          <div><small>Français</small>Bonjour ! On se retrouve à la gare à 15 h.</div>
+        </div>
+        <div class="meta">Détecté automatiquement · Copier · Échanger</div>
+      </div>
+    </div>
+
+    <div class="feature reveal">
+      <div>
+        <span class="tag">MÉTÉO</span>
+        <h3>La météo, sans ouvrir le navigateur.</h3>
+        <p>Maintenant, heure par heure et sur 7 jours, pour ta ville ou là où tu te trouves.</p>
+      </div>
+      <div class="mock">
+        <div class="wx">
+          <div class="now">Lyon<b>18°</b>Ensoleillé · Max 21° Min 11°</div>
+          <div class="days">
+            <div><span>Sam.</span><span>☀️ 21°</span></div><div><span>Dim.</span><span>⛅ 19°</span></div>
+            <div><span>Lun.</span><span>🌧️ 15°</span></div><div><span>Mar.</span><span>⛅ 17°</span></div>
+            <div><span>Mer.</span><span>☀️ 22°</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature reveal">
+      <div>
+        <span class="tag">MINUTEUR &amp; ALARMES</span>
+        <h3>Concentre-toi, il compte pour toi.</h3>
+        <p>Minuteur, chronomètre et alarmes, avec de grands chiffres qu'on règle d'un coup de molette.</p>
+      </div>
+      <div class="mock">
+        <div class="segs"><b class="on">Minuteur</b><b>Chrono</b><b>Alarmes</b></div>
+        <div class="digits"><span>00</span><em>:</em><span>24</span><em>:</em><span>59</span></div>
+      </div>
+    </div>
+
+    <div class="feature reveal">
+      <div>
+        <span class="tag">TEMPS D'ÉCRAN</span>
+        <h3>Où passe ton temps ?</h3>
+        <p>Par jour, semaine ou mois, application par application. Seul le temps où tu es vraiment
+          devant l'écran compte, et tout reste sur ton PC.</p>
+      </div>
+      <div class="mock">
+        <div class="bars"><i style="height:45%"></i><i style="height:70%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:62%"></i><i style="height:30%"></i><i style="height:20%"></i></div>
+        <div class="applist"><div><span>Chrome</span><span>2 h 14</span></div><div><span>Visual Studio Code</span><span>1 h 52</span></div><div><span>Spotify</span><span>48 min</span></div></div>
+      </div>
+    </div>
+
+    <div class="feature reveal">
+      <div>
+        <span class="tag">PERFORMANCES</span>
+        <h3>Ton PC, en direct.</h3>
+        <p>Processeur, carte graphique, mémoire, températures, disques et batterie, d'un seul regard.</p>
+      </div>
+      <div class="mock">
+        <div class="gauges">
+          <div class="gauge" style="--v:34;--c:#22d3ee"><span>34%<small>CPU</small></span></div>
+          <div class="gauge" style="--v:58;--c:#a78bfa"><span>58%<small>GPU</small></span></div>
+          <div class="gauge" style="--v:71;--c:#f472b6"><span>71%<small>RAM</small></span></div>
+        </div>
+        <div class="meta" style="text-align:center">Processeur 52 °C · Disque C: 312 Go libres</div>
+      </div>
+    </div>
+
+    <div class="feature reveal">
+      <div>
+        <span class="tag">NOTES &amp; TÂCHES</span>
+        <h3>Ta journée, dans le notch.</h3>
+        <p>Des tâches avec rappel, des notes rapides, tes fichiers récents et tes captures, toujours à un survol.</p>
+      </div>
+      <div class="mock notes">
+        <div class="done"><i></i>Envoyer le devis à Léa</div>
+        <div><i></i>Appel d'équipe · 14 h 00</div>
+        <div><i></i>Réviser le chapitre 3</div>
+        <div class="meta">2 tâches restantes aujourd'hui</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" style="padding-top:0">
+  <div class="wrap">
+    <div class="eyebrow reveal">Ton IA, ton choix</div>
+    <h2 class="reveal">Compatible avec les meilleures IA.</h2>
+    <p class="sub reveal">Utilise ta propre clé, ton abonnement, ou une IA gratuite qui tourne sur ton PC.</p>
+    <div class="chips reveal">
+      <span class="chip">ChatGPT · OpenAI</span><span class="chip">Claude · Anthropic</span>
+      <span class="chip">Gemini · Google</span><span class="chip">GitHub Copilot</span>
+      <span class="chip">Ollama · gratuit, sur ton PC</span><span class="chip">LM Studio · sur ton PC</span>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="prix">
+  <div class="wrap">
+    <div class="eyebrow reveal">Prix</div>
+    <h2 class="reveal">Un achat. Pour toujours.</h2>
+    <p class="sub reveal">Pas d'abonnement : tu achètes SIGHT une fois, et les mises à jour sont incluses.</p>
+    <div class="price reveal">
+      <div>Licence SIGHT</div>
+      <!-- À COMPLÉTER : ton prix -->
+      <div class="amount">29 €<small> TTC</small></div>
+      <ul>
+        <li>Licence à vie, sur 1 PC à la fois</li>
+        <li>Change de PC quand tu veux</li>
+        <li>Toutes les mises à jour, installées en un clic</li>
+        <li>Compatible avec toutes les IA ci-dessus</li>
+        <li>Remboursé sous 14 jours s'il ne te plaît pas</li>
+      </ul>
+      <a class="btn" href="#acheter-lien">Acheter SIGHT</a>
+      <small style="display:block;margin-top:14px;color:var(--dim)">Paiement sécurisé par Lemon Squeezy · carte bancaire, PayPal</small>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="confidentialite">
+  <div class="wrap">
+    <div class="eyebrow reveal">Confidentialité</div>
+    <h2 class="reveal">À toi, et seulement à toi.</h2>
+    <p class="sub reveal">&nbsp;</p>
+    <div class="cards3 reveal">
+      <div class="card"><div class="ico">🔒</div><h3>Sur ton PC</h3>
+        <p>Tes notes, tâches, réglages et historique restent dans ton dossier utilisateur.</p></div>
+      <div class="card"><div class="ico">👁️</div><h3>Seulement quand tu demandes</h3>
+        <p>Une capture n'est envoyée qu'à l'IA que tu as choisie, et seulement quand tu poses une question.</p></div>
+      <div class="card"><div class="ico">🚫</div><h3>Aucun pistage</h3>
+        <p>Pas de publicité, pas de statistiques cachées. Avec Ollama, rien ne quitte ton ordinateur.</p></div>
+    </div>
+    <p class="reveal" style="text-align:center;margin-top:30px"><a href="confidentialite.html">Lire la politique de confidentialité ›</a></p>
+  </div>
+</section>
+
+<section class="block get" id="obtenir">
+  <div class="wrap">
+    <img class="logo reveal" src="img/logo.svg" alt="Logo SIGHT">
+    <h2 class="reveal">Obtiens SIGHT.</h2>
+    <p class="sub reveal">Pour Windows 10 (version 1809 ou plus récente) et Windows 11, 64 bits.</p>
+    <div class="ctas reveal">
+      <a class="btn" href="#acheter-lien">Acheter SIGHT</a>
+      <a class="btn ghost" href="#faq">Des questions ?</a>
+    </div>
+    <p class="reveal" style="color:var(--dim);margin-top:22px">Tu reçois ta clé et le lien de téléchargement par e-mail, tout de suite après l'achat.</p>
+  </div>
+</section>
+
+<section class="block" id="faq" style="padding-top:0">
+  <div class="wrap faq">
+    <h2 class="reveal">Questions fréquentes</h2>
+    <p class="sub reveal">&nbsp;</p>
+    <details><summary>Est-ce que je dois payer une IA en plus ?</summary>
+      <p>Pas forcément. SIGHT peut installer Ollama, une IA gratuite qui tourne directement sur ton PC.
+        Tu peux aussi utiliser ta clé ou ton abonnement OpenAI, Anthropic, Google ou GitHub Copilot : ces services
+        te facturent alors leur utilisation directement.</p></details>
+    <details><summary>Je peux l'utiliser sur plusieurs ordinateurs ?</summary>
+      <p>Une licence fonctionne sur un PC à la fois. Tu changes d'ordinateur quand tu veux : dans SIGHT,
+        « Licence › Libérer ce PC », puis tu colles ta clé sur le nouveau. SIGHT peut aussi transférer la licence pour toi.</p></details>
+    <details><summary>Comment je reçois les mises à jour ?</summary>
+      <p>Automatiquement : SIGHT te prévient quand une nouvelle version sort et l'installe en un clic.</p></details>
+    <details><summary>Que deviennent mes données et mon écran ?</summary>
+      <p>Tes réglages, notes et historique restent sur ton PC. Une capture d'écran n'est envoyée à l'IA que quand tu
+        poses une question, et seulement à l'IA que tu as choisie. Avec Ollama, rien ne quitte ton ordinateur.</p></details>
+    <details><summary>Quelle configuration faut-il ?</summary>
+      <p>Windows 10 (version 1809 ou plus récente) ou Windows 11, 64 bits, et internet pour activer la licence.
+        Pour l'IA locale gratuite, 8 Go de mémoire au minimum sont conseillés.</p></details>
+    <details><summary>Et si SIGHT ne me plaît pas ?</summary>
+      <p>Tu es remboursé sous 14 jours après l'achat, sans avoir à te justifier. Écris-nous simplement.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="./"><img src="img/logo.svg" alt="">SIGHT</a>
+    <span>© 2026</span>
+    <div class="links">
+      <a href="cgv.html">Conditions de vente</a>
+      <a href="confidentialite.html">Confidentialité</a>
+      <a href="mentions-legales.html">Mentions légales</a>
+      <!-- À COMPLÉTER : ton e-mail de contact -->
+      <a href="mailto:contact@exemple.com">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+// The story: where we are in the tall section picks the step shown.
+(function () {
+  var story = document.getElementById("histoire");
+  var stage = story.querySelector(".stage");
+  var caps = stage.querySelectorAll(".captions p");
+  var dots = stage.querySelectorAll(".dots i");
+  var steps = caps.length, current = -1;
+  function show(i) {
+    if (i === current) return;
+    current = i;
+    stage.dataset.step = i;
+    caps.forEach(function (p, k) { p.classList.toggle("on", k === i); });
+    dots.forEach(function (d, k) { d.classList.toggle("on", k === i); });
+  }
+  function onScroll() {
+    var r = story.getBoundingClientRect();
+    var run = story.offsetHeight - window.innerHeight;
+    var t = Math.min(Math.max(-r.top / run, 0), 0.9999);
+    show(Math.floor(t * steps));
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  // The screen is drawn at 1000 × 625 and scaled to fit the window.
+  var fit = stage.querySelector(".fit");
+  function onResize() {
+    var k = Math.min(window.innerWidth * 0.94 / 1000, (window.innerHeight - 230) / 625, 1);
+    fit.style.setProperty("--k", Math.max(k, 0.3).toFixed(3));
+    onScroll();
+  }
+  window.addEventListener("resize", onResize);
+  onResize();
+  onScroll();
+
+  // Sections fade in as they come into view.
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+  }, { threshold: 0.15 });
+  document.querySelectorAll(".reveal").forEach(function (el) { io.observe(el); });
+
+  // ?etape=3 shows a step directly (handy to check the page).
+  var m = location.search.match(/etape=(\d)/);
+  if (m) { window.removeEventListener("scroll", onScroll); show(+m[1]);
+           document.querySelectorAll(".reveal").forEach(function (el) { el.classList.add("in"); }); }
+})();
+</script>
+</body>
+</html>
