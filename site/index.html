@@ -17,7 +17,7 @@
 <body>
 <!--
   À COMPLÉTER avant de mettre en ligne (cherche « À COMPLÉTER ») :
-  - les liens de paiement Stripe (https://buy.stripe.com/…) : remplace href="#lien-mensuel" et href="#lien-annuel"
+  - les liens de paiement Stripe : dans liens.js
   - ton e-mail de contact (pied de page)
 -->
 
@@ -29,7 +29,7 @@
       <a href="#fonctions">Fonctions</a>
       <a href="#prix">Prix</a>
       <a href="#faq">Questions</a>
-      <a class="btn" href="#obtenir">Obtenir SIGHT</a>
+      <a class="btn" href="obtenir.html">Obtenir SIGHT</a>
     </div>
   </div>
 </nav>
@@ -42,7 +42,7 @@
     <p class="lead">Pose ta question à voix haute. SIGHT regarde ce que tu fais, te répond,
       et vole jusqu'au bouton où cliquer.</p>
     <div class="ctas">
-      <a class="btn" href="#prix">Essayer gratuitement</a>
+      <a class="btn" href="obtenir.html">Obtenir SIGHT</a>
       <a class="btn ghost" href="#histoire">Voir comment ça marche</a>
     </div>
     <small>Paiement unique · Mises à jour incluses · Remboursé sous 14 jours</small>
@@ -260,7 +260,7 @@
           <li>Toutes les mises à jour incluses</li>
           <li>Sans engagement</li>
         </ul>
-        <a class="btn ghost" href="#lien-mensuel">Commencer l'essai</a>
+        <a class="btn ghost" data-pay="mensuel">Commencer l'essai</a>
       </div>
       <div class="price best">
         <div class="tag">2 mois offerts</div>
@@ -272,9 +272,10 @@
           <li>1 PC à la fois, change quand tu veux</li>
           <li>Toutes les mises à jour incluses</li>
         </ul>
-        <a class="btn" href="#lien-annuel">Commencer l'essai</a>
+        <a class="btn" data-pay="annuel">Commencer l'essai</a>
       </div>
     </div>
+    <p class="reveal" style="text-align:center;margin-top:22px"><a href="obtenir.html#licence">J'ai déjà une licence ›</a></p>
     <p class="reveal" style="text-align:center;color:var(--dim);margin-top:22px">Prix TTC. Paiement sécurisé par Stripe.
       Rien n'est prélevé pendant l'essai ; résilie avant la fin et tu ne paies rien.</p>
   </div>
@@ -303,10 +304,10 @@
     <h2 class="reveal">Obtiens SIGHT.</h2>
     <p class="sub reveal">Pour Windows 10 (version 1809 ou plus récente) et Windows 11, 64 bits.</p>
     <div class="ctas reveal">
-      <a class="btn" href="#prix">Essayer gratuitement</a>
+      <a class="btn" href="obtenir.html">Obtenir SIGHT</a>
       <a class="btn ghost" href="#faq">Des questions ?</a>
     </div>
-    <p class="reveal" style="color:var(--dim);margin-top:22px">Ta clé et le lien de téléchargement s'affichent tout de suite après l'inscription à l'essai.</p>
+    <p class="reveal" style="color:var(--dim);margin-top:22px">Abonne-toi, ou télécharge SIGHT si tu as déjà une licence.</p>
   </div>
 </section>
 
@@ -352,6 +353,7 @@
   </div>
 </footer>
 
+<script src="liens.js"></script>
 <script>
 // The story: where we are in the tall section picks the step shown.
 (function () {
