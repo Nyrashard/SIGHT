@@ -17,8 +17,7 @@
 <body>
 <!--
   À COMPLÉTER avant de mettre en ligne (cherche « À COMPLÉTER ») :
-  - le prix (section #prix)
-  - le lien d'achat Lemon Squeezy : remplace tous les href="#acheter-lien"
+  - les liens de paiement Stripe (https://buy.stripe.com/…) : remplace href="#lien-mensuel" et href="#lien-annuel"
   - ton e-mail de contact (pied de page)
 -->
 
@@ -43,7 +42,7 @@
     <p class="lead">Pose ta question à voix haute. SIGHT regarde ce que tu fais, te répond,
       et vole jusqu'au bouton où cliquer.</p>
     <div class="ctas">
-      <a class="btn" href="#acheter-lien">Acheter SIGHT</a>
+      <a class="btn" href="#prix">Essayer gratuitement</a>
       <a class="btn ghost" href="#histoire">Voir comment ça marche</a>
     </div>
     <small>Paiement unique · Mises à jour incluses · Remboursé sous 14 jours</small>
@@ -249,22 +248,35 @@
 <section class="block" id="prix">
   <div class="wrap">
     <div class="eyebrow reveal">Prix</div>
-    <h2 class="reveal">Un achat. Pour toujours.</h2>
-    <p class="sub reveal">Pas d'abonnement : tu achètes SIGHT une fois, et les mises à jour sont incluses.</p>
-    <div class="price reveal">
-      <div>Licence SIGHT</div>
-      <!-- À COMPLÉTER : ton prix -->
-      <div class="amount">29 €<small> TTC</small></div>
-      <ul>
-        <li>Licence à vie, sur 1 PC à la fois</li>
-        <li>Change de PC quand tu veux</li>
-        <li>Toutes les mises à jour, installées en un clic</li>
-        <li>Compatible avec toutes les IA ci-dessus</li>
-        <li>Remboursé sous 14 jours s'il ne te plaît pas</li>
-      </ul>
-      <a class="btn" href="#acheter-lien">Acheter SIGHT</a>
-      <small style="display:block;margin-top:14px;color:var(--dim)">Paiement sécurisé par Lemon Squeezy · carte bancaire, PayPal</small>
+    <h2 class="reveal">Essaie 7 jours. Gratuitement.</h2>
+    <p class="sub reveal">Puis un petit abonnement, sans engagement : tu résilies quand tu veux, en deux clics.</p>
+    <div class="prices reveal">
+      <div class="price">
+        <div>Mensuel</div>
+        <div class="amount">4,99 €<small> / mois</small></div>
+        <ul>
+          <li>7 jours d'essai gratuit</li>
+          <li>1 PC à la fois, change quand tu veux</li>
+          <li>Toutes les mises à jour incluses</li>
+          <li>Sans engagement</li>
+        </ul>
+        <a class="btn ghost" href="#lien-mensuel">Commencer l'essai</a>
+      </div>
+      <div class="price best">
+        <div class="tag">2 mois offerts</div>
+        <div>Annuel</div>
+        <div class="amount">49 €<small> / an</small></div>
+        <ul>
+          <li>7 jours d'essai gratuit</li>
+          <li>Soit 4,08 € par mois</li>
+          <li>1 PC à la fois, change quand tu veux</li>
+          <li>Toutes les mises à jour incluses</li>
+        </ul>
+        <a class="btn" href="#lien-annuel">Commencer l'essai</a>
+      </div>
     </div>
+    <p class="reveal" style="text-align:center;color:var(--dim);margin-top:22px">Prix TTC. Paiement sécurisé par Stripe.
+      Rien n'est prélevé pendant l'essai ; résilie avant la fin et tu ne paies rien.</p>
   </div>
 </section>
 
@@ -291,10 +303,10 @@
     <h2 class="reveal">Obtiens SIGHT.</h2>
     <p class="sub reveal">Pour Windows 10 (version 1809 ou plus récente) et Windows 11, 64 bits.</p>
     <div class="ctas reveal">
-      <a class="btn" href="#acheter-lien">Acheter SIGHT</a>
+      <a class="btn" href="#prix">Essayer gratuitement</a>
       <a class="btn ghost" href="#faq">Des questions ?</a>
     </div>
-    <p class="reveal" style="color:var(--dim);margin-top:22px">Tu reçois ta clé et le lien de téléchargement par e-mail, tout de suite après l'achat.</p>
+    <p class="reveal" style="color:var(--dim);margin-top:22px">Ta clé et le lien de téléchargement s'affichent tout de suite après l'inscription à l'essai.</p>
   </div>
 </section>
 
@@ -318,7 +330,11 @@
       <p>Windows 10 (version 1809 ou plus récente) ou Windows 11, 64 bits, et internet pour activer la licence.
         Pour l'IA locale gratuite, 8 Go de mémoire au minimum sont conseillés.</p></details>
     <details><summary>Et si SIGHT ne me plaît pas ?</summary>
-      <p>Tu es remboursé sous 14 jours après l'achat, sans avoir à te justifier. Écris-nous simplement.</p></details>
+      <p>Tu as 7 jours d'essai gratuit : résilie avant la fin et tu ne paies rien. Après un paiement, tu peux aussi
+        demander un remboursement dans les 14 jours.</p></details>
+    <details><summary>Comment je résilie mon abonnement ?</summary>
+      <p>Quand tu veux, sur <a href="https://link.com">link.com</a> (avec l'e-mail de ton abonnement), ou depuis SIGHT :
+        « Licence › Gérer mon abonnement ». SIGHT reste actif jusqu'à la fin de la période déjà payée.</p></details>
   </div>
 </section>
 
